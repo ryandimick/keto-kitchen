@@ -1,0 +1,28 @@
+import type { Side } from "../types";
+
+export const SIDES: Side[] = [
+  { id: "cauli-rice", n: "Cauliflower rice", m: { cal: 60, p: 2, c: 3, f: 4 }, how: "Butter, salt, 6 min in a hot pan. Don't cover it or it steams.",
+    ing: [{ q: 12, u: "oz", n: "frozen cauliflower rice", a: "Produce" }, { q: 1, u: "tbsp", n: "butter", a: "Dairy" }] },
+  { id: "sauteed-spinach", n: "Sautéed spinach", m: { cal: 90, p: 3, c: 1, f: 8 }, how: "Garlic in olive oil, spinach by the fistful, 2 min. Finish with lemon.",
+    ing: [{ q: 10, u: "oz", n: "baby spinach", a: "Produce" }, { q: 2, u: "cloves", n: "garlic", a: "Produce" }, { q: 2, u: "tbsp", n: "olive oil", a: "Pantry" }] },
+  { id: "broiled-asparagus", n: "Broiled asparagus", m: { cal: 80, p: 3, c: 2, f: 7 }, how: "Oil, salt, broiler 6 min. Char the tips.",
+    ing: [{ q: 1, u: "lb", n: "asparagus", a: "Produce" }, { q: 2, u: "tbsp", n: "olive oil", a: "Pantry" }] },
+  { id: "roasted-broccoli", n: "Roasted broccoli", m: { cal: 100, p: 4, c: 4, f: 7 }, how: "425°F, 22 min, don't crowd the pan. Browning is the point.",
+    ing: [{ q: 1, u: "lb", n: "broccoli florets", a: "Produce" }, { q: 2, u: "tbsp", n: "olive oil", a: "Pantry" }] },
+  { id: "green-beans-bacon", n: "Green beans with bacon", m: { cal: 140, p: 6, c: 5, f: 11 }, how: "Render bacon, beans into the fat, 8 min covered then 3 uncovered.",
+    ing: [{ q: 1, u: "lb", n: "green beans", a: "Produce" }, { q: 4, u: "slices", n: "bacon", a: "Meat" }] },
+  { id: "cauli-mash", n: "Cauliflower mash", m: { cal: 130, p: 4, c: 5, f: 10 }, how: "Steam soft, drain hard, blend with butter and cream. Wet cauliflower makes wet mash.",
+    ing: [{ q: 1, u: "head", n: "cauliflower", a: "Produce" }, { q: 3, u: "tbsp", n: "butter", a: "Dairy" }, { q: 0.25, u: "cup", n: "heavy cream", a: "Dairy" }] },
+  { id: "charred-cabbage", n: "Charred cabbage wedges", m: { cal: 110, p: 2, c: 4, f: 9 }, how: "Thick wedges, oil, 450°F for 30 min. Deeply underrated.",
+    ing: [{ q: 1, u: "head", n: "green cabbage", a: "Produce" }, { q: 3, u: "tbsp", n: "olive oil", a: "Pantry" }] },
+  { id: "mexican-slaw", n: "Mexican slaw", m: { cal: 120, p: 2, c: 4, f: 11 }, how: "Shredded cabbage, crema, lime, cilantro, pinch of cumin. Ten minutes ahead so it softens.",
+    ing: [{ q: 0.5, u: "head", n: "green cabbage", a: "Produce" }, { q: 1, u: "", n: "lime", a: "Produce" }, { q: 0.33, u: "cup", n: "Mexican crema", a: "Dairy" }] },
+  { id: "elote-cauli", n: "Elote-style cauliflower", m: { cal: 160, p: 5, c: 5, f: 13 }, how: "Roast florets hard, then mayo, cotija, chili powder, lime.",
+    ing: [{ q: 1, u: "head", n: "cauliflower", a: "Produce" }, { q: 3, u: "tbsp", n: "mayonnaise", a: "Pantry" }, { q: 2, u: "oz", n: "cotija", a: "Dairy" }, { q: 1, u: "", n: "lime", a: "Produce" }] },
+  { id: "green-salad", n: "Green salad", m: { cal: 90, p: 1, c: 3, f: 9 }, how: "Olive oil, red wine vinegar, salt. Dress at the table, not ahead.",
+    ing: [{ q: 5, u: "oz", n: "mixed greens", a: "Produce" }, { q: 2, u: "tbsp", n: "olive oil", a: "Pantry" }, { q: 1, u: "tbsp", n: "red wine vinegar", a: "Pantry" }] },
+  { id: "roasted-mushrooms", n: "Roasted mushrooms", m: { cal: 90, p: 3, c: 3, f: 7 }, how: "Butter, thyme, high heat. Salt at the end or they weep.",
+    ing: [{ q: 1, u: "lb", n: "cremini mushrooms", a: "Produce" }, { q: 2, u: "tbsp", n: "butter", a: "Dairy" }] },
+  { id: "creamed-spinach", n: "Creamed spinach", m: { cal: 180, p: 5, c: 5, f: 16 }, how: "Wilt, squeeze dry, then cream and parmesan. Squeezing is the whole trick.",
+    ing: [{ q: 16, u: "oz", n: "frozen spinach", a: "Produce" }, { q: 0.5, u: "cup", n: "heavy cream", a: "Dairy" }, { q: 2, u: "oz", n: "parmesan", a: "Dairy" }] },
+];
